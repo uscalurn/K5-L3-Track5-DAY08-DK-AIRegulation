@@ -34,8 +34,8 @@ Lịch đổi vai chờ nhóm xác nhận.
 
 ### @Nguyenvantung04
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành Lab 8 bước 1–4 cho 10 hệ thống trong `ngay-08/ma-tran.csv`, rà soát đối chiếu căn cứ pháp lý EU AI Act và Luật AI Việt Nam, chạy `kiem_ma_tran.py` sinh báo cáo `ket-qua/ma-tran-nghia-vu.md`.
+- Điều học được: Cùng một hệ thống AI có thể khác biệt rất lớn về mức rủi ro và nghĩa vụ giữa EU AI Act và Luật 134/2025/QH15 tùy vào danh mục rủi ro cao, vai trò nhà cung cấp hay bên triển khai, và phạm vi thị trường thực tế.
 
 ### @NguyenQuangDao
 
